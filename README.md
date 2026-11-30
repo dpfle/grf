@@ -7,7 +7,7 @@ Accelerating generalized random forests using the fixed-point method (see [our n
 
 Installation of this fork can be one through devtools
 ```R
-devtools::install_github("dfleis/grf", subdir = "r-package/grf")
+devtools::install_github("dpfle/grf", subdir = "r-package/grf")
 ```
 **Note that this will overwrite any existing installations of grf**.
 
